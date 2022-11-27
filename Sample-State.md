@@ -53,7 +53,7 @@
         id: 2,
         authorId: 2,
         productId: 2,
-        body: 'It's fake gold!',
+        body: 'Fake gold!',
         rating: 1
       },
       3: {
