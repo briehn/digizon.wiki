@@ -1,1 +1,21 @@
-< Work In Progress >
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/products`
+  * `ProductIndex`
+    * `ProductIndexItem`
+* `/products/:productId`
+  * `ProductShow`
+* `/products/:productId/reviews`
+  * `ProductReviewIndex`
+    * `ProductReviewItem`
+* `/reviews/new`
+  * `ReviewsForm`
+* `/reviews/:productId/edit`
+  * `ReviewsForm`
+* `/cart`
+  * `CartIndex`
+    * `CartIndexItem`
