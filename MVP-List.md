@@ -18,14 +18,14 @@ BLANK, an Amazon clone, is an online shopping platform that allows users to logi
 
 4. ### **Feature Two [CRUD] : Shopping Cart** (_Around two days_)
     - Users will be able to:
-      1. View items in their shopping cart. [READ]
-      2. Add items to or remove items from their shopping cart. [CREATE | DELETE]
-      3. Edit item quantities from their shopping cart. [UPDATE] 
+      1. View items in their shopping cart. **[READ]**
+      2. Add items to or remove items from their shopping cart. **[CREATE | DELETE]**
+      3. Edit item quantities from their shopping cart. **[UPDATE]** 
 
 5. ### **Feature Three [CRUD]: Reviews/Ratings** (_Around two days_)
     - Users will be able to:
-      1. Write reviews for specific products they have purchased. [CREATE]
-      2. Read reviews posted by other customers. [READ]
+      1. Write reviews for specific products they have purchased. **[CREATE]**
+      2. Read reviews posted by other customers. **[READ]**
 
 6. ### **Feature Four: Search** (_Around two days_)
     - Users will be able to:
