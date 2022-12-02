@@ -10,9 +10,6 @@
 * `POST /api/users`: Sign Up
   * `cart`
     * `GET /api/users/:user_id/cart/:id`: Returns User Cart
-    * `POST /api/users/:user_id/cart`: Adds Item to Cart
-    * `PATCH /api/users/:user_id/cart/:id`: Update Item(s) in Cart
-    * `DELETE /api/users/:user_id/cart/:id`: Delete Item(s) in Cart
 
 `session`
 * `POST /api/session`: Login
@@ -30,3 +27,8 @@
 * `POST /api/reviews`: Create a Review
 * `PATCH /api/reviews/:id`: Update a Review
 * `DELETE /api/reviews/:id`: Delete a Review
+
+`cart`
+* `POST /api/cart/:id`: Adds Item to Cart
+* `PATCH /api/cart/:id`: Update Item(s) in Cart
+* `DELETE /api/cart/:id`: Delete Item(s) in Cart
