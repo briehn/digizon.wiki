@@ -19,6 +19,7 @@
 * `GET /api/products`: Returns All Products
 * `GET /api/products/:product_id`: Returns Specified Product
 * `GET /api/products/:product_id/reviews`: Returns All Reviews for Product
+* `GET /api/products/:product_id/category`: Returns Product Category
 
 `category`
 * `GET /api/category/:id`: Returns a Category
