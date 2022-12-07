@@ -21,9 +21,6 @@
 * `GET /api/products/:product_id/reviews`: Returns All Reviews for Product
 * `GET /api/products/:product_id/category`: Returns Product Category
 
-`category`
-* `GET /api/category/:id`: Returns a Category
-
 `reviews`
 * `POST /api/reviews`: Create a Review
 * `PATCH /api/reviews/:id`: Update a Review
