@@ -8,8 +8,6 @@
 `users`
 * `GET /api/users`: Returns (Current) User Information
 * `POST /api/users`: Sign Up
-  * `cart`
-    * `GET /api/users/:user_id/cart/:id`: Returns User Cart
 
 `session`
 * `POST /api/session`: Login
@@ -27,6 +25,7 @@
 * `DELETE /api/reviews/:id`: Delete a Review
 
 `cart`
-* `POST /api/cart/:id`: Adds Item to Cart
-* `PATCH /api/cart/:id`: Update Item(s) in Cart
-* `DELETE /api/cart/:id`: Delete Item(s) in Cart
+* `GET /api/cart/:user_id`: Returns User Cart
+* `POST /api/cart/:user_id`: Adds Item to Cart
+* `PATCH /api/cart/:user_id`: Update Item(s) in Cart
+* `DELETE /api/cart/:user_id`: Delete Item(s) in Cart
