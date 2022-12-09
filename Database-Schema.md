@@ -51,7 +51,7 @@
 **Notes**
 * index on `user_id`
 * index on `product_id`
-* `has_many products`
+* `belongs_to products`
 * `belongs_to user`
 * `user_id` references `users`
 * `product_id` references `products`
