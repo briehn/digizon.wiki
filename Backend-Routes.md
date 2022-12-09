@@ -26,6 +26,6 @@
 
 `cart`
 * `GET /api/cart/:user_id`: Returns User Cart
-* `POST /api/cart/:user_id`: Adds Item to Cart
-* `PATCH /api/cart/:user_id`: Update Item(s) in Cart
-* `DELETE /api/cart/:user_id`: Delete Item(s) in Cart
+* `POST /api/cart/`: Adds Item to Cart
+* `PATCH /api/cart/`: Update Item(s) in Cart
+* `DELETE /api/cart/`: Delete Item(s) in Cart
