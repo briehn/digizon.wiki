@@ -8,8 +8,6 @@
 `users`
 * `GET /api/users`: Returns (Current) User Information
 * `POST /api/users`: Sign Up
-* `GET /api/users/:user_id/review/:review_id`: Returns a users specific review
-
 `session`
 * `POST /api/session`: Login
 * `DELETE /api/session`: Logout
@@ -18,6 +16,7 @@
 * `GET /api/products`: Returns All Products
 * `GET /api/products/:product_id`: Returns Specified Product
 * `GET /api/products/:product_id/reviews`: Returns All Reviews for Product
+* `GET /api/products/:product_id/reviews/:review_id`: Returns a Specific Review
 * `GET /api/products/:product_id/category`: Returns Product Category
 
 `reviews`
