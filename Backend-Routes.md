@@ -8,6 +8,7 @@
 `users`
 * `GET /api/users`: Returns (Current) User Information
 * `POST /api/users`: Sign Up
+* `GET /api/users/:user_id/review/:review_id`: Returns a users specific review
 
 `session`
 * `POST /api/session`: Login
