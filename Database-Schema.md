@@ -65,6 +65,7 @@
 | `id `| integer | not null, primary key  |
 | `author_id` | integer | not null, indexed, foreign key |
 | `product_id` | integer | not null, indexed, foreign key  |
+| `headline`  | text | not null  |
 | `body`  | text | not null  |
 | `rating` | integer | not null  |
 | `created_at`  | datetime  | not null |
