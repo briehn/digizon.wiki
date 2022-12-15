@@ -1,6 +1,6 @@
 # MVP List
 
-BLANK, an Amazon clone, is an online shopping platform that allows users to login, browse and add products to their cart.
+Digizon, an Amazon clone, is an online shopping platform that allows users to login, browse and add products to their cart.
 
 1. Hosting on Render (_Less than a day_)
 
