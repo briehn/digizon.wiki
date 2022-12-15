@@ -1,7 +1,7 @@
-Welcome to the amazon-clone wiki!
+Welcome to the Digizon wiki!
 
-# Amazon Clone Design Documents
-[Amazon Clone Live (Not Implemented)](https://github.com/briehn/amazon-clone)
+# Digizon Design Documents
+[Digizon Live Link](digizon.onrender.com)
 * [MVP List](https://github.com/briehn/amazon-clone/wiki/MVP-List)
 * [Database Schema](https://github.com/briehn/amazon-clone/wiki/Database-Schema)
 * [Sample State](https://github.com/briehn/amazon-clone/wiki/Sample-State)
